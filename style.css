@@ -50,3 +50,35 @@ header p {
     border-radius: 8px;
     border-left: 4px solid #345995;
 }
+
+
+
+.task-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.priority {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.high {
+    background: #ffe0e0;
+    color: #d63031;
+}
+
+.medium {
+    background: #fff0cc;
+    color: #b7791f;
+}
+
+.low {
+    background: #d9f7e8;
+    color: #218c59;
+}
+
